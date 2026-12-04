@@ -1,0 +1,23 @@
+.venv/
+bridge/bin/
+__pycache__/
+.pytest_cache/
+state/*
+logs/*
+exports/*
+acceptance/sandbox*/
+config-backups/
+
+# Machine-local files and generated outputs
+/outputs/
+/*.lnk
+/task_plan.md
+/findings.md
+/progress.md
+
+# Keep written acceptance reports; raw evidence stays local.
+/acceptance/*
+!/acceptance/*.md
+!/acceptance/recurrence-20261026-1758/
+/acceptance/recurrence-20261026-1758/*
+!/acceptance/recurrence-20261026-1758/*.md

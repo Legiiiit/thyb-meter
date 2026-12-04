@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thyb-meter-mcp"
+version = "1.2.0"
+description = "Local MCP and x86 reflection host for ThybMeterManager V1.07"
+requires-python = ">=3.12,<3.13"
+dependencies = ["mcp==1.28.1", "pywin32==312"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

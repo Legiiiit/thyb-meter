@@ -1,0 +1,1242 @@
+{
+  "version": "1.0.0",
+  "source_executable_sha256": "AA4A5DF2F487EE68E8B8F076E43ADF2C3DDF86480968CAA3FDF4B5FA69DB8BC6",
+  "summary": {
+    "mapped": 101,
+    "original_empty": 20,
+    "original_unwired": 2
+  },
+  "notes": [
+    "Mappings are not a claim that every external action was physically executed.",
+    "Current THTE driver has only eight read-only measurements.",
+    "SMS modem delivery and physical printing require explicit requested targets; not sent during acceptance.",
+    "Original xls is GB2312 tab-separated text.",
+    "Original empty and unwired handlers are listed separately."
+  ],
+  "controls": [
+    {
+      "form": "AddHard",
+      "control": "Close",
+      "label": "关闭窗口",
+      "event": "Click",
+      "handler": "Close_Click",
+      "interface": "meter_hardware_save / meter_hardware_delete / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "AddHard",
+      "control": "AddHardButton",
+      "label": "添加硬件",
+      "event": "Click",
+      "handler": "AddHardButton_Click",
+      "interface": "meter_hardware_save / meter_hardware_delete / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "AlarmSet",
+      "control": "SetComport",
+      "label": "保存设置",
+      "event": "Click",
+      "handler": "SetComport_Click",
+      "interface": "meter_sms_settings_update",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "AlarmSet",
+      "control": "button1",
+      "label": "发送测试",
+      "event": "Click",
+      "handler": "button1_Click",
+      "interface": "meter_sms_test",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ClearDataWnd",
+      "control": "CMDOK",
+      "label": "删除数据",
+      "event": "Click",
+      "handler": "CMDOK_Click",
+      "interface": "meter_records_delete",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "Guide",
+      "control": "GuideLable",
+      "label": "欢迎使用硬件向导来完成硬件配置服务!",
+      "event": "Click",
+      "handler": "GuideLable_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "Guide",
+      "control": "StartButton",
+      "label": "开始添加",
+      "status": "original_unwired",
+      "interface": null
+    },
+    {
+      "form": "HistoryChart",
+      "control": "ToolSet",
+      "label": "界面设置",
+      "event": "Click",
+      "handler": "ToolSet_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "ZoomAdd",
+      "label": "放大曲线",
+      "event": "Click",
+      "handler": "ZoomAdd_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "ZoomSub",
+      "label": "缩小曲线",
+      "event": "Click",
+      "handler": "ZoomSub_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "ToolUpData",
+      "label": "刷新界面",
+      "event": "Click",
+      "handler": "ToolUpData_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "ToolPrint",
+      "label": "打印曲线",
+      "event": "Click",
+      "handler": "ToolPrint_Click",
+      "interface": "meter_print",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "PrintGrid",
+      "label": "打印表格",
+      "event": "Click",
+      "handler": "PrintGrid_Click",
+      "interface": "meter_print",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "ExportXls",
+      "label": "导出表格",
+      "event": "Click",
+      "handler": "ExportXls_Click",
+      "interface": "meter_history_export",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "PrintImg",
+      "label": "打印图表",
+      "event": "Click",
+      "handler": "PrintImg_Click",
+      "interface": "meter_print",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "toolStripLabel1",
+      "label": " 时间:",
+      "event": "Click",
+      "handler": "toolStripLabel1_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "TreeChannelView",
+      "label": "",
+      "event": "AfterSelect",
+      "handler": "TreeChannelView_AfterSelect",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "TreeChannelView",
+      "label": "",
+      "event": "DoubleClick",
+      "handler": "TreeChannelView_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "TreeHardView",
+      "label": "",
+      "event": "AfterSelect",
+      "handler": "TreeHardView_AfterSelect",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "HistoryChart",
+      "control": "ButtonOk",
+      "label": "查询",
+      "event": "Click",
+      "handler": "ButtonOk_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ProjectManagerMenu",
+      "label": "工程管理",
+      "event": "Click",
+      "handler": "ProjectManagerMenu_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "MainFrame",
+      "control": "AddHardMenuItem",
+      "label": "添加硬件",
+      "event": "Click",
+      "handler": "AddHardMenuItem_Click",
+      "interface": "meter_hardware_save",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ManagerHardMenuItem",
+      "label": "硬件管理",
+      "event": "Click",
+      "handler": "ManagerHardMenuItem_Click",
+      "interface": "meter_view_open",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ClearHard",
+      "label": "清空硬件",
+      "event": "Click",
+      "handler": "ClearHard_Click",
+      "interface": "meter_hardware_clear",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "HardGuideMenuItem",
+      "label": "硬件向导",
+      "event": "Click",
+      "handler": "HardGuideMenuItem_Click",
+      "interface": "meter_view_open",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "StartMenuItem",
+      "label": "启动采集",
+      "event": "Click",
+      "handler": "StartMenuItem_Click",
+      "interface": "meter_acquisition",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "StopMenuItem",
+      "label": "停止采集",
+      "event": "Click",
+      "handler": "StopMenuItem_Click",
+      "interface": "meter_acquisition",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "SysSetMenuItem",
+      "label": "系统设置",
+      "event": "Click",
+      "handler": "SysSetMenuItem_Click",
+      "interface": "meter_settings_update",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ExitMenuItem",
+      "label": "退出程序",
+      "event": "Click",
+      "handler": "ExitMenuItem_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "MainFrame",
+      "control": "StartApp",
+      "label": "Start App",
+      "event": "Click",
+      "handler": "启动WebToolStripMenuItem_Click",
+      "interface": "meter_mobile",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "HistoryReportMenuItem",
+      "label": "历史报表",
+      "event": "Click",
+      "handler": "HistoryReportMenuItem_Click",
+      "interface": "meter_view_open",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "HistoryChartMenuItem",
+      "label": "历史记录",
+      "event": "Click",
+      "handler": "HistoryChartMenuItem_Click",
+      "interface": "meter_view_open",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "TrendMenuItem",
+      "label": "实时趋势",
+      "event": "Click",
+      "handler": "TrendMenuItem_Click",
+      "interface": "meter_view_open",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "MeterMenuItem",
+      "label": "实时监控",
+      "event": "Click",
+      "handler": "MeterMenuItem_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "MainFrame",
+      "control": "SetAlrmMenuItem",
+      "label": "报警设置",
+      "event": "Click",
+      "handler": "SetAlrmMenuItem_Click",
+      "interface": "meter_alarms",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ComMenuItem",
+      "label": "串口监视",
+      "event": "Click",
+      "handler": "ComMenuItem_Click",
+      "interface": "meter_serial_monitor",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ChinesMenuItem",
+      "label": "简体中文",
+      "event": "Click",
+      "handler": "ChinesMenuItem_Click",
+      "interface": "meter_settings_update",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "Bg5MenuItem",
+      "label": "繁体中文",
+      "event": "Click",
+      "handler": "Bg5MenuItem_Click",
+      "interface": "meter_settings_update",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "englishToolStripMenuItem",
+      "label": "English",
+      "event": "Click",
+      "handler": "englishToolStripMenuItem_Click",
+      "interface": "meter_settings_update",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "AlarmSetMenuItem",
+      "label": "短信报警",
+      "event": "Click",
+      "handler": "AlarmSetMenuItem_Click",
+      "interface": "meter_sms_settings_get / meter_sms_test",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "DataRestoreMenuItem",
+      "label": "删除记录",
+      "event": "Click",
+      "handler": "DataRestoreMenuItem_Click",
+      "interface": "meter_records_delete",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolStart",
+      "label": "启动采集",
+      "event": "Click",
+      "handler": "ToolStart_Click",
+      "interface": "meter_acquisition",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolStop",
+      "label": "停止采集",
+      "event": "Click",
+      "handler": "ToolStop_Click",
+      "interface": "meter_acquisition",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolGuide",
+      "label": "硬件向导",
+      "event": "Click",
+      "handler": "ToolGuide_Click",
+      "interface": "meter_view_open",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolAddHard",
+      "label": "添加硬件",
+      "event": "Click",
+      "handler": "ToolAddHard_Click",
+      "interface": "meter_hardware_save",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolManagerHard",
+      "label": "硬件管理",
+      "event": "Click",
+      "handler": "ToolManagerHard_Click",
+      "interface": "meter_view_open",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolPrintReport",
+      "label": "实时表格",
+      "event": "Click",
+      "handler": "ToolPrintGrid_Click",
+      "interface": "meter_view_open(table)",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolPrintGrid",
+      "label": "实时棒图",
+      "event": "Click",
+      "handler": "ToolPrintReport_Click",
+      "interface": "meter_view_open(bar)",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolMeter",
+      "label": "实时监控",
+      "event": "Click",
+      "handler": "ToolMeter_Click",
+      "interface": "meter_view_open",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolConfig",
+      "label": "波形画面",
+      "event": "Click",
+      "handler": "ToolConfig_Click",
+      "interface": "meter_view_open",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolHistoryReport",
+      "label": "历史记录",
+      "event": "Click",
+      "handler": "ToolHistoryReport_Click",
+      "interface": "meter_view_open",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolTrend",
+      "label": "实时曲线",
+      "event": "Click",
+      "handler": "ToolTrend_Click",
+      "interface": "meter_view_open",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "F5Button",
+      "label": "全屏显示",
+      "event": "Click",
+      "handler": "F5Button_Click",
+      "interface": "meter_view_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainFrame",
+      "control": "ToolHistoryChart",
+      "label": "历史曲线",
+      "status": "original_unwired",
+      "interface": null
+    },
+    {
+      "form": "MainMeter",
+      "control": "toolStripButton1",
+      "label": "放大仪表",
+      "event": "Click",
+      "handler": "toolStripButton1_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainMeter",
+      "control": "toolStripButton2",
+      "label": "缩小仪表",
+      "event": "Click",
+      "handler": "toolStripButton2_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainMeter",
+      "control": "NextPage",
+      "label": "下一页",
+      "event": "Click",
+      "handler": "NextPage_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainMeter",
+      "control": "PrePage",
+      "label": "上一页",
+      "event": "Click",
+      "handler": "PrePage_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainMeter",
+      "control": "Fpage",
+      "label": "第一页",
+      "event": "Click",
+      "handler": "Fpage_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainMeter",
+      "control": "EndPage",
+      "label": "最后页",
+      "event": "Click",
+      "handler": "EndPage_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainMeter",
+      "control": "Play",
+      "label": "自动播放",
+      "event": "Click",
+      "handler": "Play_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainMeter",
+      "control": "Stop",
+      "label": "停止播放",
+      "event": "Click",
+      "handler": "Stop_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "MainMeter",
+      "control": "Meter[num]",
+      "label": "",
+      "event": "MouseDown",
+      "handler": "TitlesMouseDown",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "MainMeter",
+      "control": "Meter[num]",
+      "label": "",
+      "event": "MouseUp",
+      "handler": "TitlesMouseUp",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "MeterSize",
+      "control": "label1",
+      "label": "",
+      "event": "Click",
+      "handler": "label1_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "MeterSize",
+      "control": "Intro",
+      "label": "拖动边框修改尺寸",
+      "event": "Click",
+      "handler": "Intro_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "MeterSize",
+      "control": "CmdOK",
+      "label": "确认修改",
+      "event": "Click",
+      "handler": "CmdOK_Click",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "RealBar",
+      "control": "MainChart",
+      "label": "chart1",
+      "event": "Click",
+      "handler": "MainChart_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "Report",
+      "control": "TreeHardView",
+      "label": "",
+      "event": "AfterSelect",
+      "handler": "TreeHardView_AfterSelect",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "SetChart",
+      "control": "AutoChartColor",
+      "label": "透明曲线背景",
+      "event": "CheckedChanged",
+      "handler": "AutoChartColor_CheckedChanged",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "SetChart",
+      "control": "AusoScrollSize",
+      "label": "自动曲线坐标",
+      "event": "CheckedChanged",
+      "handler": "AusoScrollSize_CheckedChanged",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "SetChart",
+      "control": "Close",
+      "label": "取消",
+      "event": "Click",
+      "handler": "Close_Click",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "SetChart",
+      "control": "AddHardButton",
+      "label": "确认",
+      "event": "Click",
+      "handler": "AddHardButton_Click",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "SizeWnd",
+      "control": "label1",
+      "label": "",
+      "event": "Click",
+      "handler": "label1_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "SizeWnd",
+      "control": "Intro",
+      "label": "拖动边框修改尺寸",
+      "event": "Click",
+      "handler": "Intro_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "SizeWnd",
+      "control": "CmdOK",
+      "label": "确认修改",
+      "event": "Click",
+      "handler": "CmdOK_Click",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "ToolSet",
+      "label": "界面设置",
+      "event": "Click",
+      "handler": "ToolSet_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "ToolSize",
+      "label": "修改尺寸",
+      "event": "Click",
+      "handler": "ToolSize_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "ToolUser",
+      "label": "编辑列表",
+      "event": "Click",
+      "handler": "ToolUser_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "ZoomAdd",
+      "label": "放大曲线",
+      "event": "Click",
+      "handler": "ZoomAdd_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "ZoomSub",
+      "label": "缩小曲线",
+      "event": "Click",
+      "handler": "ZoomSub_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "ToolUpData",
+      "label": "重载排序",
+      "event": "Click",
+      "handler": "ToolUpData_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "ToolClear",
+      "label": "清空列表",
+      "event": "Click",
+      "handler": "ToolClear_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "ToolDefualt",
+      "label": "默认列表",
+      "event": "Click",
+      "handler": "ToolDefualt_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "Meter[num]",
+      "label": "",
+      "event": "MouseDown",
+      "handler": "MeterMouseDown",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "Values[num]",
+      "label": "",
+      "event": "MouseDown",
+      "handler": "TitlesMouseDown",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "Values[num]",
+      "label": "",
+      "event": "MouseUp",
+      "handler": "TitlesMouseUp",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "Units[num]",
+      "label": "",
+      "event": "MouseDown",
+      "handler": "TitlesMouseDown",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "Units[num]",
+      "label": "",
+      "event": "MouseUp",
+      "handler": "TitlesMouseUp",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "Titles[num]",
+      "label": "",
+      "event": "MouseDown",
+      "handler": "TitlesMouseDown",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "Titles[num]",
+      "label": "",
+      "event": "MouseUp",
+      "handler": "TitlesMouseUp",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfig",
+      "control": "Chart[num]",
+      "label": "",
+      "event": "MouseDown",
+      "handler": "ChartMouseDown",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfigSet",
+      "control": "Fcolor",
+      "label": "",
+      "event": "MouseUp",
+      "handler": "FcolorClick",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfigSet",
+      "control": "Bcolor",
+      "label": "",
+      "event": "MouseUp",
+      "handler": "BcolorClick",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfigSet",
+      "control": "FSize",
+      "label": "",
+      "event": "SelectedIndexChanged",
+      "handler": "FSize_SelectedIndexChanged",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfigSet",
+      "control": "AusoScrollSize",
+      "label": "自动曲线坐标",
+      "event": "CheckedChanged",
+      "handler": "AusoScrollSize_CheckedChanged",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfigSet",
+      "control": "NameFontSize",
+      "label": "",
+      "event": "SelectedIndexChanged",
+      "handler": "NameFontSize_SelectedIndexChanged",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfigSet",
+      "control": "AutoChartColor",
+      "label": "透明曲线背景",
+      "event": "CheckedChanged",
+      "handler": "AutoChartColor_CheckedChanged",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfigSet",
+      "control": "CColor",
+      "label": "",
+      "event": "MouseUp",
+      "handler": "CcolorClick",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfigSet",
+      "control": "Close",
+      "label": "取消",
+      "event": "Click",
+      "handler": "Close_Click",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "ToolConfigSet",
+      "control": "AddHardButton",
+      "label": "确认",
+      "event": "Click",
+      "handler": "AddHardButton_Click",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "TrendChart",
+      "control": "ToolSet",
+      "label": "界面设置",
+      "event": "Click",
+      "handler": "ToolSet_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "TrendChart",
+      "control": "ZoomAdd",
+      "label": "放大曲线",
+      "event": "Click",
+      "handler": "ZoomAdd_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "TrendChart",
+      "control": "ZoomSub",
+      "label": "缩小曲线",
+      "event": "Click",
+      "handler": "ZoomSub_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "TrendChart",
+      "control": "ToolUpData",
+      "label": "刷新界面",
+      "event": "Click",
+      "handler": "ToolUpData_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "TrendChart",
+      "control": "ToolPrint",
+      "label": "打印曲线",
+      "event": "Click",
+      "handler": "ToolPrint_Click",
+      "interface": "meter_print",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "TrendChart",
+      "control": "TreeChannelView",
+      "label": "",
+      "event": "AfterSelect",
+      "handler": "TreeChannelView_AfterSelect",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "TrendChart",
+      "control": "TreeChannelView",
+      "label": "",
+      "event": "DoubleClick",
+      "handler": "TreeChannelView_Click",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "TrendChart",
+      "control": "TreeHardView",
+      "label": "",
+      "event": "AfterSelect",
+      "handler": "TreeHardView_AfterSelect",
+      "interface": "meter_view_action / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "TrendChart",
+      "control": "ChartMain",
+      "label": "MainChart",
+      "event": "Click",
+      "handler": "ChartMain_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "WndList",
+      "control": "TreeHardView",
+      "label": "",
+      "event": "AfterSelect",
+      "handler": "TreeHardView_AfterSelect",
+      "interface": "meter_hardware_save / meter_hardware_delete / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "WndList",
+      "control": "AddButton",
+      "label": "添加硬件",
+      "event": "Click",
+      "handler": "AddButton_Click",
+      "interface": "meter_hardware_save / meter_hardware_delete / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "WndList",
+      "control": "DelButton",
+      "label": "删除硬件",
+      "event": "Click",
+      "handler": "DelButton_Click",
+      "interface": "meter_hardware_save / meter_hardware_delete / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "WndList",
+      "control": "RefButton",
+      "label": "刷新列表",
+      "event": "Click",
+      "handler": "RefButton_Click",
+      "interface": "meter_hardware_save / meter_hardware_delete / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "WndList",
+      "control": "TabControl",
+      "label": "",
+      "event": "SelectedIndexChanged",
+      "handler": "OnSelectTabIndex",
+      "interface": "meter_hardware_save / meter_hardware_delete / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "WndList",
+      "control": "tabPageHardInfo",
+      "label": "硬件信息",
+      "event": "Click",
+      "handler": "tabPageHardInfo_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "WndList",
+      "control": "AddHardButton",
+      "label": "编辑硬件",
+      "event": "Click",
+      "handler": "AddHardButton_Click",
+      "interface": "meter_hardware_save / meter_hardware_delete / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "WndList",
+      "control": "CheckHardButton",
+      "label": "串口扫描",
+      "event": "Click",
+      "handler": "CheckHardButton_Click",
+      "interface": "meter_serial_ports",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "WndList",
+      "control": "GridViewParm",
+      "label": "",
+      "event": "CellEndEdit",
+      "handler": "GridViewParm_CellContentClick",
+      "interface": "meter_channel_update / meter_parameter_write",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "WndList",
+      "control": "tabPageSV",
+      "label": "控制设置",
+      "event": "Click",
+      "handler": "tabPageSV_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "WndList",
+      "control": "tabPageParm",
+      "label": "内部参数",
+      "event": "Click",
+      "handler": "tabPageParm_Click",
+      "interface": null,
+      "status": "original_empty",
+      "validation": "original handler has no behavior"
+    },
+    {
+      "form": "WndSet",
+      "control": "Close",
+      "label": "取消",
+      "event": "Click",
+      "handler": "Close_Click",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    },
+    {
+      "form": "WndSet",
+      "control": "AddHardButton",
+      "label": "确认",
+      "event": "Click",
+      "handler": "AddHardButton_Click",
+      "interface": "meter_settings_update / meter_ui_action",
+      "status": "mapped",
+      "validation": "window and API tested; see acceptance report for individual action coverage"
+    }
+  ]
+}

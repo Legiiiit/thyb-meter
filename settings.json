@@ -1,0 +1,7 @@
+{
+  "data_dir": "../1.07",
+  "original_exe": "../1.07/ThybMeterManager.exe",
+  "original_sha256": "AA4A5DF2F487EE68E8B8F076E43ADF2C3DDF86480968CAA3FDF4B5FA69DB8BC6",
+  "pipe_timeout_seconds": 15,
+  "timezone": "+08:00"
+}
